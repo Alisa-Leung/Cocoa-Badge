@@ -570,12 +570,202 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Switch:SW_SPDT"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_SPDT"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Switch, single pole double throw"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch single-pole double-throw spdt ON-ON"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_SPDT_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.651 0.254) (xy 1.651 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 -2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_SPDT_1_1"
+				(rectangle
+					(start -3.175 3.81)
+					(end 3.175 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
-		(at 127 77.47)
+		(at 127 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7d296931-dce1-44d6-aaeb-3abb37b99f2d")
+		(uuid "51ef96c1-3a84-4f53-9b64-b32a2f5e0165")
 	)
 	(junction
 		(at 137.16 97.79)
@@ -584,16 +774,26 @@
 		(uuid "99dddd57-bc3e-479c-a246-8aad2fa41f02")
 	)
 	(junction
+		(at 137.16 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a113e95e-44ff-454e-ab00-ee520e3c180e")
+	)
+	(junction
 		(at 127 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bbe8d328-50d3-4d98-8d7e-cf43a49d2930")
 	)
-	(junction
-		(at 137.16 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ed47c11b-b4f4-4877-83a8-dfdd208dcb19")
+	(wire
+		(pts
+			(xy 121.92 74.93) (xy 127 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12d9ce35-ff38-440d-ba28-e5709e9b5a18")
 	)
 	(wire
 		(pts
@@ -607,6 +807,16 @@
 	)
 	(wire
 		(pts
+			(xy 106.68 77.47) (xy 106.68 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1786a959-4946-47ac-9c7a-ff37e24061f9")
+	)
+	(wire
+		(pts
 			(xy 106.68 85.09) (xy 106.68 90.17)
 		)
 		(stroke
@@ -617,13 +827,23 @@
 	)
 	(wire
 		(pts
-			(xy 127 77.47) (xy 127 78.74)
+			(xy 127 74.93) (xy 137.16 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2b31610a-df6c-45b7-bb5a-d3ac8cda9b01")
+		(uuid "385f02f8-bb3b-4d94-a55e-40008c12a8c3")
+	)
+	(wire
+		(pts
+			(xy 147.32 74.93) (xy 147.32 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39fdf1ca-ee2e-4acd-a8fb-17c25f1a0bf8")
 	)
 	(wire
 		(pts
@@ -647,13 +867,13 @@
 	)
 	(wire
 		(pts
-			(xy 127 77.47) (xy 137.16 77.47)
+			(xy 137.16 74.93) (xy 147.32 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7eacc510-0acc-4b03-aa6a-d045b8071537")
+		(uuid "9b11106f-4727-47a1-acdd-2256d37a3b45")
 	)
 	(wire
 		(pts
@@ -697,23 +917,23 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 77.47) (xy 137.16 78.74)
+			(xy 106.68 72.39) (xy 111.76 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c8786b1e-23b6-4d11-83bc-4f19c42eeb66")
+		(uuid "db28c80c-d566-4714-8fd6-76f0c4fd4102")
 	)
 	(wire
 		(pts
-			(xy 106.68 77.47) (xy 127 77.47)
+			(xy 137.16 74.93) (xy 137.16 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cda006ec-a272-4f0d-ad95-0bed000118d1")
+		(uuid "dc21462f-ddb4-4486-b32f-264b3054d751")
 	)
 	(wire
 		(pts
@@ -737,23 +957,96 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 77.47) (xy 147.32 77.47)
+			(xy 127 74.93) (xy 127 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e394ffdb-db2e-403e-8d42-5b62a7c141fe")
+		(uuid "e185af77-68c2-470d-8cda-3d506e7e1ef2")
 	)
-	(wire
-		(pts
-			(xy 147.32 77.47) (xy 147.32 78.74)
+	(symbol
+		(lib_id "Switch:SW_SPDT")
+		(at 116.84 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "07a23fbc-7313-4aac-8859-8fa3c67dab97")
+		(property "Reference" "SW1"
+			(at 116.84 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(stroke
-			(width 0)
-			(type default)
+		(property "Value" "SW_SPDT"
+			(at 116.84 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(uuid "e6a97251-ab3b-4def-855f-5e809f2dc4ea")
+		(property "Footprint" ""
+			(at 116.84 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Switch, single pole double throw"
+			(at 116.84 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "419e09dd-71d8-439a-85ad-c356ea929ecc")
+		)
+		(pin "1"
+			(uuid "fbb39cc8-bb13-4043-b9cf-5ebb7ede19e2")
+		)
+		(pin "2"
+			(uuid "b50ebea7-e412-4b18-aed9-7f26a10a9375")
+		)
+		(instances
+			(project "cocoa badge"
+				(path "/df81a696-1933-46f0-9aa5-c9f969b73b35"
+					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Device:LED")
